@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <base href="/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>استعلام العملاء | تبر TIBR</title>
+  <meta name="description" content="تبر TIBR منصة لاستعلام العملاء ومتابعة الأقساط والقروض وفترات المهلة وجدولة السداد في مكان واحد.">
+  <meta name="author" content="TIBR">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tibr-clients.web.app/">
+  <script type="application/ld+json">
+    
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "تبر",
+      "alternateName": "TIBR",
+      "url": "https://tibr-clients.web.app/",
+      "inLanguage": "ar"
+    }
+  </script>
+
+  <!-- ✅ Google Verification -->
+  <meta name="google-site-verification" content="EBUPqfXm8GhsSs7moAQHoW9Tl4T0CLdRylOA6z1jM_o" />
+
+  <!-- ✅ PWA / Web App -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#07566A">
+
+  <!-- ✅ Apple iOS Web App -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="TIBR | استعلام العملاء">
+  <link rel="apple-touch-icon" href="assets/assets/images/logo.png">
+
+  <!-- ✅ Favicon -->
+  <link rel="icon" type="image/png" href="assets/assets/images/logo.png">
+
+  <!-- ✅ Manifest -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- ✅ Open Graph (Social Media) -->
+  <meta property="og:title" content="استعلام العملاء | تبر TIBR">
+  <meta property="og:site_name" content="تبر TIBR">
+  <meta property="og:description" content="تبر TIBR منصة لاستعلام العملاء ومتابعة الأقساط والقروض وفترات المهلة وجدولة السداد في مكان واحد.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tibr-clients.web.app/">
+  <meta property="og:image" content="https://tibr-clients.web.app/assets/assets/images/logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="استعلام العملاء | تبر TIBR">
+  <meta name="twitter:description" content="تبر TIBR لاستعلام العملاء ومتابعة الأقساط والقروض وفترات المهلة.">
+  <meta name="twitter:image" content="https://tibr-clients.web.app/assets/assets/images/logo.png">
+
+  <!-- ✅ iOS Startup Image (اختياري – يمكن توليدها لاحقًا) -->
+  <!-- <link rel="apple-touch-startup-image" href="icons/splash.png"> -->
+
+  <style>
+    :root { color-scheme: light; }
+    html, body { margin: 0; min-height: 100%; background: #05090D; }
+    #app-loading {
+      position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 16px; text-align: center;
+      color: #ffffff;
+      background: linear-gradient(130deg, #05090D 0%, #092B35 38%, #07566A 70%, #17140D 100%);
+      font: bold 26px serif; z-index: 10; padding: 24px; box-sizing: border-box;
+      opacity: 0; animation: splash-appear 2s ease-in-out forwards;
+    }
+    #app-loading .logo-frame {
+      width: min(320px, 72vw); padding: 7px; border-radius: 22px;
+      border: 2px solid #C1A15B; background: #fff; box-shadow: 0 14px 32px #001c2680;
+    }
+    #app-loading .logo { display: block; width: 100%; height: auto; border-radius: 15px; }
+    #app-loading .tagline { max-width: 560px; font-size: 25px; line-height: 1.5; }
+    #app-loading .credits { color: #E2C98E; font-size: 17px; line-height: 1.6; }
+    #app-loading .phone { direction: ltr; unicode-bidi: isolate; color: #ffffffb8; font-size: 15px; }
+    #app-loading .splash-main {
+      display: flex; flex-direction: column; align-items: center;
+      justify-content: center; gap: 16px; width: 100%;
+    }
+    #app-loading .welcome-time {
+      display: grid; gap: 4px; color: #C1A15B; font-size: 20px;
+      line-height: 1.45; text-align: center; font-variant-numeric: tabular-nums;
+    }
+    #app-loading .welcome-time .greeting { font-size: 24px; }
+    #app-loading .credits { position: absolute; left: 24px; right: 24px; bottom: max(7vh, 28px); }
+    #app-loading .spinner {
+      width: 28px; height: 28px; border: 2.5px solid #ffffff38;
+      border-top-color: #C1A15B; border-radius: 50%; animation: app-spin .8s linear infinite;
+    }
+    #app-loading.splash-exit { opacity: 0; transition: opacity 1.2s ease; }
+    @keyframes splash-appear { to { opacity: 1; } }
+    @keyframes app-spin { to { transform: rotate(360deg); } }
+    @media (max-height: 680px) {
+      #app-loading { gap: 10px; }
+      #app-loading .logo-frame { width: min(230px, 40vh); }
+      #app-loading .tagline { font-size: 21px; }
+    }
+  </style>
+
+</head>
+<body>
+  <div id="app-loading" role="status" aria-live="polite">
+    <div class="splash-main">
+      <div class="logo-frame"><img class="logo" src="assets/assets/images/TEBR1.png" alt="شعار TIBR" /></div>
+      <div class="tagline">استعلام العملاء فى ثوبه الجديد</div>
+      <div class="welcome-time" aria-live="polite">
+        <div class="greeting" id="splash-greeting"></div>
+        <div id="splash-date"></div>
+        <div id="splash-clock"></div>
+      </div>
+      <div class="spinner" aria-hidden="true"></div>
+    </div>
+    <div class="credits"> CodeCrafters21 تنفيذ<div class="phone">+201557069620</div></div>
+  </div>
+  <script>
+    (function updateSplashClock() {
+      const now = new Date();
+      const hour = now.getHours();
+      const greeting = document.getElementById('splash-greeting');
+      const date = document.getElementById('splash-date');
+      const clock = document.getElementById('splash-clock');
+      if (greeting && date && clock) {
+        greeting.textContent = hour >= 5 && hour < 17 ? 'صباح الخير' : 'مساء الخير';
+        const formattedDate = new Intl.DateTimeFormat('ar-EG-u-nu-latn', {
+          weekday: 'long', day: 'numeric', month: 'long', year: 'numeric'
+        }).format(now);
+        date.textContent = formattedDate.replace('،', ' .');
+        const displayHour = hour % 12 || 12;
+        clock.textContent = String(displayHour).padStart(2, '0') + ':' +
+          String(now.getMinutes()).padStart(2, '0') + (hour < 12 ? ' ص' : ' م');
+      }
+      window.setTimeout(updateSplashClock, 30000);
+    })();
+    const splashStartedAt = performance.now();
+    window.addEventListener('flutter-first-frame', function () {
+      const remaining = Math.max(0, 7000 - (performance.now() - splashStartedAt));
+      window.setTimeout(function () {
+        const splash = document.getElementById('app-loading');
+        if (!splash) return;
+        splash.classList.add('splash-exit');
+        window.setTimeout(() => splash.remove(), 1300);
+      }, remaining);
+    }, { once: true });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
+

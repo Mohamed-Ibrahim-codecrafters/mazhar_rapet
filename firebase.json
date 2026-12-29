@@ -1,0 +1,40 @@
+{
+  "flutter": {
+    "platforms": {
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "al-mazhar25",
+          "configurations": {
+            "android": "1:500049529780:android:dc3fdc0ad46a3d5d1fc0e1",
+            "ios": "1:500049529780:ios:c0f7783d24dfe2171fc0e1",
+            "macos": "1:500049529780:ios:c0f7783d24dfe2171fc0e1",
+            "web": "1:500049529780:web:61d73a1be87ee9041fc0e1",
+            "windows": "1:500049529780:web:3bdcd9055a49207b1fc0e1"
+          }
+        }
+      },
+      "android": {
+        "default": {
+          "projectId": "al-mazhar25",
+          "appId": "1:500049529780:android:dc3fdc0ad46a3d5d1fc0e1",
+          "fileOutput": "android/app/google-services.json"
+        }
+      }
+    }
+  },
+  "hosting": {
+    "site": "tibr-clients",
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

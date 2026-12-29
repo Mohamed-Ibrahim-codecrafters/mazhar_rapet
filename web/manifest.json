@@ -1,0 +1,14 @@
+{
+  "name": "TIBR | استعلام العملاء",
+  "short_name": "TIBR",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F5F5F1",
+  "theme_color": "#07566A",
+  "description": "TIBR لاستعلام العملاء ومتابعة الأقساط والمهلة والقروض.",
+  "orientation": "any",
+  "prefer_related_applications": false,
+  "icons": [
+    {"src": "assets/assets/images/logo.png", "sizes": "337x356", "type": "image/png", "purpose": "any"}
+  ]
+}

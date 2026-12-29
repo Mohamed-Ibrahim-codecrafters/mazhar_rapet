@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "500049529780",
+    "project_id": "al-mazhar25",
+    "storage_bucket": "al-mazhar25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500049529780:android:dc3fdc0ad46a3d5d1fc0e1",
+        "android_client_info": {
+          "package_name": "com.example.mazhar_client"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGK7462sABAjyTvChkZ6F7Qq_ZixvSch0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500049529780:android:c3d9e96572b1ef421fc0e1",
+        "android_client_info": {
+          "package_name": "com.example.su_hesapey25"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGK7462sABAjyTvChkZ6F7Qq_ZixvSch0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
